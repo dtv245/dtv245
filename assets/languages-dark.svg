@@ -31,10 +31,10 @@
 <rect x="419.0" y="70.0" width="90.0" height="2.5" fill="#8b949e"><title>2025 · Other: 2%</title></rect>
 <text x="464.0" y="288" text-anchor="middle" font-size="13" font-weight="600" fill="#e6edf3">2025</text>
 <rect x="699.0" y="169.1" width="90.0" height="95.9" fill="#3178c6"><title>2026 · TypeScript: 49%</title></rect>
-<rect x="699.0" y="112.1" width="90.0" height="56.0" fill="#b07219"><title>2026 · Java: 29%</title></rect>
-<rect x="699.0" y="91.1" width="90.0" height="19.9" fill="#4F5D95"><title>2026 · PHP: 11%</title></rect>
-<rect x="699.0" y="90.8" width="90.0" height="0.5" fill="#f1e05a"><title>2026 · JavaScript: 0%</title></rect>
-<rect x="699.0" y="83.9" width="90.0" height="5.9" fill="#3572A5"><title>2026 · Python: 4%</title></rect>
+<rect x="699.0" y="111.7" width="90.0" height="56.3" fill="#b07219"><title>2026 · Java: 29%</title></rect>
+<rect x="699.0" y="91.0" width="90.0" height="19.8" fill="#4F5D95"><title>2026 · PHP: 11%</title></rect>
+<rect x="699.0" y="90.6" width="90.0" height="0.5" fill="#f1e05a"><title>2026 · JavaScript: 0%</title></rect>
+<rect x="699.0" y="83.8" width="90.0" height="5.9" fill="#3572A5"><title>2026 · Python: 4%</title></rect>
 <rect x="699.0" y="76.5" width="90.0" height="6.3" fill="#336790"><title>2026 · PLpgSQL: 4%</title></rect>
 <rect x="699.0" y="71.7" width="90.0" height="3.8" fill="#c6538c"><title>2026 · SCSS: 2%</title></rect>
 <rect x="699.0" y="70.0" width="90.0" height="0.7" fill="#8b949e"><title>2026 · Other: 1%</title></rect>
